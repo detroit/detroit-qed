@@ -1,5 +1,11 @@
 = Detroit QED Tool
 
+== Moved into Detroit
+
+This repository's code and history are now in the Detroit repository,
+under {plugins/detroit-qed}[https://github.com/detroit/detroit/tree/master/plugins/detroit-qed]. Its release tags there are named detroit-qed-VERSION.
+This repository is archived.
+
 License:: GPL v.3
 Copyright:: (c) 2011 Thomas Sawyer
 
